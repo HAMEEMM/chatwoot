@@ -119,7 +119,7 @@
     "@types/react": "~18.3.18",
     "@welldone-software/why-did-you-render": "^10.0.1",
     "dotenv-cli": "^7.4.2",
-    "eslint": "^8.57.0",
+    "eslint": "^9.26.0",
     "eslint-config-expo": "^8.0.1",
     "eslint-config-prettier": "^9.1.0",
     "eslint-plugin-prettier": "^5.2.1",
